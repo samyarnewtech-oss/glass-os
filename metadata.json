@@ -1,0 +1,5 @@
+{
+  "name": "GlassOS",
+  "description": "A lightweight, aesthetic web-based window manager featuring a Gemini-powered assistant, draggable windows, and a responsive desktop environment.",
+  "requestFramePermissions": []
+}
